@@ -40,3 +40,9 @@ Rodent control begins with a location-specific observation record rather than a 
 [English rodent signs and entry-point inspection](https://maribsanitation.wordpress.com/en/rodent-inspection/)
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+
+## مواد توعوية مرتبطة | Related educational posts
+
+- [Reddit — تحديد منافذ دخول القوارض والوقاية من تكرار المشكلة](https://www.reddit.com/r/u_maribsanitation1/comments/1yudmzj/)
+- [Instagram — فحص منافذ الدخول للقوارض في مستودعات دبي](https://www.instagram.com/p/DgWO9xeKZz9/)

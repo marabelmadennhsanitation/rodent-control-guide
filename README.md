@@ -46,3 +46,7 @@ Rodent control begins with a location-specific observation record rather than a 
 
 - [Reddit — تحديد منافذ دخول القوارض والوقاية من تكرار المشكلة](https://www.reddit.com/r/u_maribsanitation1/comments/1yudmzj/)
 - [Instagram — فحص منافذ الدخول للقوارض في مستودعات دبي](https://www.instagram.com/p/DgWO9xeKZz9/)
+
+## نموذج قبل المعاينة والمتابعة | Observation record
+
+[سجل رصد القوارض والفئران — قالب عربي وإنجليزي قابل للنسخ](OBSERVATION-RECORD.md) يضم جدولًا للحالات المنزلية والتجارية، وملاحظات آمنة قبل الفحص، ومراجع لكل إمارة. احتفظ بالخانات المكتملة محليًا؛ لا تضع بيانات العملاء في المستودع العام.

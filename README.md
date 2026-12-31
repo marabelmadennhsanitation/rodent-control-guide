@@ -50,3 +50,11 @@ Rodent control begins with a location-specific observation record rather than a 
 ## نموذج قبل المعاينة والمتابعة | Observation record
 
 [سجل رصد القوارض والفئران — قالب عربي وإنجليزي قابل للنسخ](OBSERVATION-RECORD.md) يضم جدولًا للحالات المنزلية والتجارية، وملاحظات آمنة قبل الفحص، ومراجع لكل إمارة. احتفظ بالخانات المكتملة محليًا؛ لا تضع بيانات العملاء في المستودع العام.
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Bluesky — مكافحة القوارض في دبي: فحص منافذ الدخول قرب المخازن](https://bsky.app/profile/did:plc:isajpcu6ihrqrneuv7xx3hcc/post/3n5fx4az7ah2f)
+- [Pinterest — رأس الخيمة: مكافحة القوارض ومنافذ الدخول](https://www.pinterest.com/pin/1121537113495217756/)
